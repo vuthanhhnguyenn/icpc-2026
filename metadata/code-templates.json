@@ -1,0 +1,772 @@
+[
+  {
+    "title": "Chia căn - Part 1",
+    "category": "Chia căn",
+    "source": "https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition",
+    "file": "code-templates/Chia căn/Chia căn - Part 1.md",
+    "code_blocks": 9
+  },
+  {
+    "title": "Chia căn - Part 2",
+    "category": "Chia căn",
+    "source": "https://wiki.vnoi.info/algo/data-structures/mo-algorithm",
+    "file": "code-templates/Chia căn/Chia căn - Part 2.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Chia căn - 🆕 - Phần I",
+    "category": "Chia căn",
+    "source": "https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition-I-new",
+    "file": "code-templates/Chia căn/Chia căn - 🆕 - Phần I.md",
+    "code_blocks": 12
+  },
+  {
+    "title": "Chia căn - 🆕 - Phần II",
+    "category": "Chia căn",
+    "source": "https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition-II-new",
+    "file": "code-templates/Chia căn/Chia căn - 🆕 - Phần II.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Chia đôi tập (Meet in the middle)",
+    "category": "Các kỹ thuật cơ bản",
+    "source": "https://wiki.vnoi.info/algo/basic/meet-in-the-middle.md",
+    "file": "code-templates/Các kỹ thuật cơ bản/Chia đôi tập (Meet in the middle).md",
+    "code_blocks": 8
+  },
+  {
+    "title": "Fun with bits",
+    "category": "Các kỹ thuật cơ bản",
+    "source": "https://wiki.vnoi.info/translate/topcoder/fun-with-bits",
+    "file": "code-templates/Các kỹ thuật cơ bản/Fun with bits.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Hai con trỏ",
+    "category": "Các kỹ thuật cơ bản",
+    "source": "https://wiki.vnoi.info/algo/basic/two-pointers",
+    "file": "code-templates/Các kỹ thuật cơ bản/Hai con trỏ.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Phép toán bit",
+    "category": "Các kỹ thuật cơ bản",
+    "source": "https://wiki.vnoi.info/algo/basic/bitwise-operators.md",
+    "file": "code-templates/Các kỹ thuật cơ bản/Phép toán bit.md",
+    "code_blocks": 14
+  },
+  {
+    "title": "Tìm kiếm nhị phân",
+    "category": "Các kỹ thuật cơ bản",
+    "source": "https://wiki.vnoi.info/algo/basic/Binary-Search",
+    "file": "code-templates/Các kỹ thuật cơ bản/Tìm kiếm nhị phân.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Đệ quy và quay lui",
+    "category": "Các kỹ thuật cơ bản",
+    "source": "https://wiki.vnoi.info/algo/basic/backtracking.md",
+    "file": "code-templates/Các kỹ thuật cơ bản/Đệ quy và quay lui.md",
+    "code_blocks": 9
+  },
+  {
+    "title": "Bảng băm (Hash table)",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/hash-table",
+    "file": "code-templates/Cấu trúc dữ liệu/Bảng băm (Hash table).md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Deque và tìm min max trên đoạn tịnh tiến",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/deque-min-max",
+    "file": "code-templates/Cấu trúc dữ liệu/Deque và tìm min max trên đoạn tịnh tiến.md",
+    "code_blocks": 9
+  },
+  {
+    "title": "Mảng cộng dồn và mảng hiệu",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/prefix-sum-and-difference-array.md",
+    "file": "code-templates/Cấu trúc dữ liệu/Mảng cộng dồn và mảng hiệu.md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Mảng và danh sách liên kết",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/array-vs-linked-lists",
+    "file": "code-templates/Cấu trúc dữ liệu/Mảng và danh sách liên kết.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Ngăn xếp (stack)",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/Stack",
+    "file": "code-templates/Cấu trúc dữ liệu/Ngăn xếp (stack).md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Persistent Data Structures",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/persistent-data-structures",
+    "file": "code-templates/Cấu trúc dữ liệu/Persistent Data Structures.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Persistent Data Structures - 🆕",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/persistent-data-structures-2",
+    "file": "code-templates/Cấu trúc dữ liệu/Persistent Data Structures - 🆕.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Skip List",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/Skip-Lists",
+    "file": "code-templates/Cấu trúc dữ liệu/Skip List.md",
+    "code_blocks": 8
+  },
+  {
+    "title": "Sparse Table và bài toán RMQ",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/rmq",
+    "file": "code-templates/Cấu trúc dữ liệu/Sparse Table và bài toán RMQ.md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Static Wavelet Tree - 🆕",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/algo/data-structures/static-wavelet-tree",
+    "file": "code-templates/Cấu trúc dữ liệu/Static Wavelet Tree - 🆕.md",
+    "code_blocks": 18
+  },
+  {
+    "title": "\\\"Nhảy nhị phân\\\" với bộ nhớ O(n)",
+    "category": "Cấu trúc dữ liệu",
+    "source": "https://wiki.vnoi.info/vnoi-magazine/2023/binary-lifting",
+    "file": "code-templates/Cấu trúc dữ liệu/＼＂Nhảy nhị phân＼＂ với bộ nhớ O(n).md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Cây Phân Đoạn - Segment Tree - Part 1",
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/segment-tree-basic.md",
+    "file": "code-templates/Cấu trúc dữ liệu dạng cây/Cây Phân Đoạn - Segment Tree - Part 1.md",
+    "code_blocks": 9
+  },
+  {
+    "title": "Cây Phân Đoạn - Segment Tree - Part 2",
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/segment-tree-extend",
+    "file": "code-templates/Cấu trúc dữ liệu dạng cây/Cây Phân Đoạn - Segment Tree - Part 2.md",
+    "code_blocks": 30
+  },
+  {
+    "title": "Cải tiến Segment Tree",
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "source": "https://wiki.vnoi.info/translate/codeforces/Efficient-and-easy-segment-trees.md",
+    "file": "code-templates/Cấu trúc dữ liệu dạng cây/Cải tiến Segment Tree.md",
+    "code_blocks": 11
+  },
+  {
+    "title": "Fenwick Tree (Binary Indexed Tree)",
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/fenwick",
+    "file": "code-templates/Cấu trúc dữ liệu dạng cây/Fenwick Tree (Binary Indexed Tree).md",
+    "code_blocks": 8
+  },
+  {
+    "title": "Fenwick Tree (Binary Indexed Tree) 2D",
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/fenwick-2d",
+    "file": "code-templates/Cấu trúc dữ liệu dạng cây/Fenwick Tree (Binary Indexed Tree) 2D.md",
+    "code_blocks": 11
+  },
+  {
+    "title": "Interval Tree trên tập đoạn thẳng",
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/interval-tree-tap-doan-thang",
+    "file": "code-templates/Cấu trúc dữ liệu dạng cây/Interval Tree trên tập đoạn thẳng.md",
+    "code_blocks": 9
+  },
+  {
+    "title": "Li-chao Tree (Cây phân đoạn trên tập đường thẳng)",
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/lichao-tree",
+    "file": "code-templates/Cấu trúc dữ liệu dạng cây/Li-chao Tree (Cây phân đoạn trên tập đường thẳng).md",
+    "code_blocks": 15
+  },
+  {
+    "title": "Bao lồi",
+    "category": "Hình học",
+    "source": "https://wiki.vnoi.info/translate/wcipeg/Convex-Hull",
+    "file": "code-templates/Hình học/Bao lồi.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Hình học tính toán phần 1: Khái niệm",
+    "category": "Hình học",
+    "source": "https://wiki.vnoi.info/algo/geometry/basic-geometry-1",
+    "file": "code-templates/Hình học/Hình học tính toán phần 1： Khái niệm.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Hình học tính toán phần 2: Giao điểm",
+    "category": "Hình học",
+    "source": "https://wiki.vnoi.info/algo/geometry/basic-geometry-2",
+    "file": "code-templates/Hình học/Hình học tính toán phần 2： Giao điểm.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Hình học tính toán phần 3: Đa giác",
+    "category": "Hình học",
+    "source": "https://wiki.vnoi.info/algo/geometry/basic-geometry-3",
+    "file": "code-templates/Hình học/Hình học tính toán phần 3： Đa giác.md",
+    "code_blocks": 8
+  },
+  {
+    "title": "Sum-constrained convex optimization",
+    "category": "Hình học",
+    "source": "https://wiki.vnoi.info/algo/trick/convex_greedy",
+    "file": "code-templates/Hình học/Sum-constrained convex optimization.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Thuật toán đường quét (sweep line)",
+    "category": "Hình học",
+    "source": "https://wiki.vnoi.info/algo/geometry/Sweep-Line.md",
+    "file": "code-templates/Hình học/Thuật toán đường quét (sweep line).md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Tổng Minkowski",
+    "category": "Hình học",
+    "source": "https://wiki.vnoi.info/algo/trick/minkowski-sum",
+    "file": "code-templates/Hình học/Tổng Minkowski.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Trò chơi Nim & Định lý Sprague-Grundy",
+    "category": "Lý thuyết trò chơi",
+    "source": "https://wiki.vnoi.info/algo/math/game-theory.md",
+    "file": "code-templates/Lý thuyết trò chơi/Trò chơi Nim & Định lý Sprague-Grundy.md",
+    "code_blocks": 7
+  },
+  {
+    "title": "Kĩ thuật Bao lồi trong QHĐ",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/cht",
+    "file": "code-templates/Quy hoạch động/Kĩ thuật Bao lồi trong QHĐ.md",
+    "code_blocks": 14
+  },
+  {
+    "title": "Một số kĩ thuật tối ưu hoá QHĐ",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/Mot-so-ky-thuat-toi-uu-hoa-thuat-toan-Quy-Hoach-Dong",
+    "file": "code-templates/Quy hoạch động/Một số kĩ thuật tối ưu hoá QHĐ.md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Quy hoạch động Bitmask",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/dp-bitmask",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động Bitmask.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Quy hoạch động Chia để trị",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/dpdnc",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động Chia để trị.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Quy hoạch động SOS - Phần 1",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/dp-sos-1",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động SOS - Phần 1.md",
+    "code_blocks": 16
+  },
+  {
+    "title": "Quy hoạch động SOS - Phần 2",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/dp-sos-2",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động SOS - Phần 2.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Quy hoạch động chữ số",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/digit-dp",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động chữ số.md",
+    "code_blocks": 7
+  },
+  {
+    "title": "Quy hoạch động cái túi (DP Knapsack), phần 1",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/dp-knapsack-1",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động cái túi (DP Knapsack), phần 1.md",
+    "code_blocks": 12
+  },
+  {
+    "title": "Quy hoạch động cái túi (DP Knapsack), phần 2",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/dp-knapsack-2",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động cái túi (DP Knapsack), phần 2.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Quy hoạch động cơ bản (Phần 1)",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/basic-dynamic-programming-1.md",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động cơ bản (Phần 1).md",
+    "code_blocks": 13
+  },
+  {
+    "title": "Quy hoạch động cơ bản (Phần 2)",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/basic-dynamic-programming-2.md",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động cơ bản (Phần 2).md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Quy hoạch động trên DAG",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/vnoi-magazine/2023/shortest-path-dag",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động trên DAG.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Quy hoạch động trên cây",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/algo/dp/treedp",
+    "file": "code-templates/Quy hoạch động/Quy hoạch động trên cây.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Tối ưu quy hoạch động 1 chiều (1D1D)",
+    "category": "Quy hoạch động",
+    "source": "https://wiki.vnoi.info/vnoi-magazine/2023/1d1d-dp-optimization",
+    "file": "code-templates/Quy hoạch động/Tối ưu quy hoạch động 1 chiều (1D1D).md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Căn bậc hai modulo",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/sqrt-mod-p",
+    "file": "code-templates/Số học/Căn bậc hai modulo.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Giai thừa modulo nguyên tố",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/factorial-modulo-prime",
+    "file": "code-templates/Số học/Giai thừa modulo nguyên tố.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Hàm Mobius",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/translate/quora/mobius-function.md",
+    "file": "code-templates/Số học/Hàm Mobius.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Hàm nhân tính (Multiplicative Function)",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/multiplicative-function",
+    "file": "code-templates/Số học/Hàm nhân tính (Multiplicative Function).md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Kiểm tra số nguyên tố",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/algebra/primality_check.md",
+    "file": "code-templates/Số học/Kiểm tra số nguyên tố.md",
+    "code_blocks": 9
+  },
+  {
+    "title": "Logarit rời rạc",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/discrete-log",
+    "file": "code-templates/Số học/Logarit rời rạc.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Modulo cơ bản",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/modulo",
+    "file": "code-templates/Số học/Modulo cơ bản.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Nghịch đảo modulo",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/modular-inverse",
+    "file": "code-templates/Số học/Nghịch đảo modulo.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Phi hàm Euler",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/algebra/phi-ham-euler",
+    "file": "code-templates/Số học/Phi hàm Euler.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Phân tích thừa số nguyên tố",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/integer-factorization",
+    "file": "code-templates/Số học/Phân tích thừa số nguyên tố.md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Sàng nguyên tố",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/algebra/prime_sieve.md",
+    "file": "code-templates/Số học/Sàng nguyên tố.md",
+    "code_blocks": 20
+  },
+  {
+    "title": "Số các ước và Tổng các ước",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/divisors",
+    "file": "code-templates/Số học/Số các ước và Tổng các ước.md",
+    "code_blocks": 7
+  },
+  {
+    "title": "Tính tổ hợp nCk",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/algebra/nCk",
+    "file": "code-templates/Số học/Tính tổ hợp nCk.md",
+    "code_blocks": 14
+  },
+  {
+    "title": "a^b mod c - Lũy thừa nhị phân",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/algebra/binary_exponentation.md",
+    "file": "code-templates/Số học/a^b mod c - Lũy thừa nhị phân.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Định lý Lucas",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/translate/he/Lucas-theorem",
+    "file": "code-templates/Số học/Định lý Lucas.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Định lý Thặng dư Trung Hoa (CRT)",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/math/crt",
+    "file": "code-templates/Số học/Định lý Thặng dư Trung Hoa (CRT).md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Ước chung lớn nhất & Thuật toán Euclid",
+    "category": "Số học",
+    "source": "https://wiki.vnoi.info/algo/algebra/euclid",
+    "file": "code-templates/Số học/Ước chung lớn nhất & Thuật toán Euclid.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Matroid",
+    "category": "Tham lam",
+    "source": "https://wiki.vnoi.info/algo/math/matroid",
+    "file": "code-templates/Tham lam/Matroid.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Tham lam",
+    "category": "Tham lam",
+    "source": "https://wiki.vnoi.info/algo/greedy-new",
+    "file": "code-templates/Tham lam/Tham lam.md",
+    "code_blocks": 7
+  },
+  {
+    "title": "Chia để trị",
+    "category": "Tối ưu hoá",
+    "source": "https://wiki.vnoi.info/algo/basic/divide-and-conquer",
+    "file": "code-templates/Tối ưu hoá/Chia để trị.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Chia để trị Chen Danqi",
+    "category": "Tối ưu hoá",
+    "source": "https://wiki.vnoi.info/algo/basic/chen-danqi-dnc",
+    "file": "code-templates/Tối ưu hoá/Chia để trị Chen Danqi.md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Chặt nhị phân song song",
+    "category": "Tối ưu hoá",
+    "source": "https://wiki.vnoi.info/algo/search/parallel-binary-search",
+    "file": "code-templates/Tối ưu hoá/Chặt nhị phân song song.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Local Search",
+    "category": "Tối ưu hoá",
+    "source": "https://wiki.vnoi.info/algo/search/Local-Search",
+    "file": "code-templates/Tối ưu hoá/Local Search.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Tìm kiếm tam phân - Ternary Search",
+    "category": "Tối ưu hoá",
+    "source": "https://wiki.vnoi.info/translate/emaxx/Tim-kiem-tam-phan-Ternary-Search",
+    "file": "code-templates/Tối ưu hoá/Tìm kiếm tam phân - Ternary Search.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Bao hàm - Loại trừ (Principle of Inclusion-Exclusion)",
+    "category": "Tổ hợp và Xác suất",
+    "source": "https://wiki.vnoi.info/algo/algebra/pie",
+    "file": "code-templates/Tổ hợp và Xác suất/Bao hàm - Loại trừ (Principle of Inclusion-Exclusion).md",
+    "code_blocks": 7
+  },
+  {
+    "title": "Các kiến thức cơ bản về Tổ hợp (Combinatorics)",
+    "category": "Tổ hợp và Xác suất",
+    "source": "https://wiki.vnoi.info/translate/he/Number-Theory-5",
+    "file": "code-templates/Tổ hợp và Xác suất/Các kiến thức cơ bản về Tổ hợp (Combinatorics).md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Xác suất",
+    "category": "Tổ hợp và Xác suất",
+    "source": "https://wiki.vnoi.info/translate/topcoder/Hieu-ve-xac-suat",
+    "file": "code-templates/Tổ hợp và Xác suất/Xác suất.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Aho-Corasick",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/aho-corasick",
+    "file": "code-templates/Xử lý xâu/Aho-Corasick.md",
+    "code_blocks": 9
+  },
+  {
+    "title": "Hash",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/hash",
+    "file": "code-templates/Xử lý xâu/Hash.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "KMP",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/kmp",
+    "file": "code-templates/Xử lý xâu/KMP.md",
+    "code_blocks": 8
+  },
+  {
+    "title": "Manacher",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/manacher",
+    "file": "code-templates/Xử lý xâu/Manacher.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Suffix Array",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/suffix-array",
+    "file": "code-templates/Xử lý xâu/Suffix Array.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Trie",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/trie",
+    "file": "code-templates/Xử lý xâu/Trie.md",
+    "code_blocks": 11
+  },
+  {
+    "title": "Tổng quan",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/basic",
+    "file": "code-templates/Xử lý xâu/Tổng quan.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Z-function",
+    "category": "Xử lý xâu",
+    "source": "https://wiki.vnoi.info/algo/string/z-algo",
+    "file": "code-templates/Xử lý xâu/Z-function.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Khử nhân ma trận",
+    "category": "Đại số - Giải tích",
+    "source": "https://wiki.vnoi.info/algo/trick/counting-without-matrix-multiplication",
+    "file": "code-templates/Đại số - Giải tích/Khử nhân ma trận.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Nhân ma trận",
+    "category": "Đại số - Giải tích",
+    "source": "https://wiki.vnoi.info/algo/trick/matrix-multiplication",
+    "file": "code-templates/Đại số - Giải tích/Nhân ma trận.md",
+    "code_blocks": 8
+  },
+  {
+    "title": "Nhân nhanh đa thức - FFT",
+    "category": "Đại số - Giải tích",
+    "source": "https://wiki.vnoi.info/algo/trick/FFT",
+    "file": "code-templates/Đại số - Giải tích/Nhân nhanh đa thức - FFT.md",
+    "code_blocks": 8
+  },
+  {
+    "title": "Áp dụng bất ngờ của đạo hàm",
+    "category": "Đại số - Giải tích",
+    "source": "https://wiki.vnoi.info/vnoi-magazine/2023/derivative-application",
+    "file": "code-templates/Đại số - Giải tích/Áp dụng bất ngờ của đạo hàm.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Bài toán 2-SAT",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/2-SAT",
+    "file": "code-templates/Đồ thị chung/Bài toán 2-SAT.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Bài toán Luồng cực đại trên mạng",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/flow",
+    "file": "code-templates/Đồ thị chung/Bài toán Luồng cực đại trên mạng.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Cây khung nhỏ nhất trên đồ thị vô hướng",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/minimum-spanning-tree.md",
+    "file": "code-templates/Đồ thị chung/Cây khung nhỏ nhất trên đồ thị vô hướng.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Cặp ghép cực đại",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/max-matching",
+    "file": "code-templates/Đồ thị chung/Cặp ghép cực đại.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Disjoint Set Union (DSU)",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/data-structures/disjoint-set-union",
+    "file": "code-templates/Đồ thị chung/Disjoint Set Union (DSU).md",
+    "code_blocks": 15
+  },
+  {
+    "title": "Disjoint Set Union (DSU) Rollback",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/data-structures/dsu-rollback",
+    "file": "code-templates/Đồ thị chung/Disjoint Set Union (DSU) Rollback.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Luồng với chi phí cực tiểu",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/min-cost-flow",
+    "file": "code-templates/Đồ thị chung/Luồng với chi phí cực tiểu.md",
+    "code_blocks": 2
+  },
+  {
+    "title": "Phần 1: DFS trên DAG; thuật toán Dijkstra",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/shortest-path",
+    "file": "code-templates/Đồ thị chung/Phần 1： DFS trên DAG; thuật toán Dijkstra.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Phần 2: Xử lý chu trình âm",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/shortest-path-2",
+    "file": "code-templates/Đồ thị chung/Phần 2： Xử lý chu trình âm.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Phần 3: Thuật toán SPFA",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/spfa",
+    "file": "code-templates/Đồ thị chung/Phần 3： Thuật toán SPFA.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Thuật toán BFS 0-1",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/bfs-01",
+    "file": "code-templates/Đồ thị chung/Thuật toán BFS 0-1.md",
+    "code_blocks": 3
+  },
+  {
+    "title": "Thuật toán duyệt đồ thị theo chiều rộng (BFS)",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/breadth-first-search.md",
+    "file": "code-templates/Đồ thị chung/Thuật toán duyệt đồ thị theo chiều rộng (BFS).md",
+    "code_blocks": 10
+  },
+  {
+    "title": "Thuật toán duyệt đồ thị theo chiều sâu (DFS)",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/Depth-First-Search-Tree.md",
+    "file": "code-templates/Đồ thị chung/Thuật toán duyệt đồ thị theo chiều sâu (DFS).md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Tổng quan về lý thuyết đồ thị",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/graph",
+    "file": "code-templates/Đồ thị chung/Tổng quan về lý thuyết đồ thị.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Đường đi - Chu trình Euler",
+    "category": "Đồ thị chung",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/euler-cycle.md",
+    "file": "code-templates/Đồ thị chung/Đường đi - Chu trình Euler.md",
+    "code_blocks": 5
+  },
+  {
+    "title": "Bài toán Lubenica - RMQ trên cây",
+    "category": "Đồ thị dạng cây",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/lubenica-vnoj",
+    "file": "code-templates/Đồ thị dạng cây/Bài toán Lubenica - RMQ trên cây.md",
+    "code_blocks": 1
+  },
+  {
+    "title": "Bài toán RMQ & Bài toán LCA (Dịch)",
+    "category": "Đồ thị dạng cây",
+    "source": "https://wiki.vnoi.info/translate/topcoder/Range-Minimum-Query-and-Lowest-Common-Ancestor",
+    "file": "code-templates/Đồ thị dạng cây/Bài toán RMQ & Bài toán LCA (Dịch).md",
+    "code_blocks": 7
+  },
+  {
+    "title": "Heavy Light Decomposition",
+    "category": "Đồ thị dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/heavy-light-decomposition",
+    "file": "code-templates/Đồ thị dạng cây/Heavy Light Decomposition.md",
+    "code_blocks": 6
+  },
+  {
+    "title": "Lowest Common Ancestor (LCA)",
+    "category": "Đồ thị dạng cây",
+    "source": "https://wiki.vnoi.info/algo/data-structures/lca-binlift.md",
+    "file": "code-templates/Đồ thị dạng cây/Lowest Common Ancestor (LCA).md",
+    "code_blocks": 15
+  },
+  {
+    "title": "Thuật toán phân tách trọng tâm",
+    "category": "Đồ thị dạng cây",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/centroid-decomposition.md",
+    "file": "code-templates/Đồ thị dạng cây/Thuật toán phân tách trọng tâm.md",
+    "code_blocks": 4
+  },
+  {
+    "title": "Đường đi Euler trên cây",
+    "category": "Đồ thị dạng cây",
+    "source": "https://wiki.vnoi.info/algo/graph-theory/euler-tour-on-tree.md",
+    "file": "code-templates/Đồ thị dạng cây/Đường đi Euler trên cây.md",
+    "code_blocks": 6
+  }
+]

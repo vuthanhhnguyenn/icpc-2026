@@ -1,0 +1,132 @@
+category,roadmap_title,difficulty,url,filename,source_kind
+Các kỹ thuật cơ bản,Sắp xếp,⭐,https://wiki.vnoi.info/algo/basic/sorting-new,Sắp xếp.md,html
+Các kỹ thuật cơ bản,Tìm kiếm nhị phân,⭐,https://wiki.vnoi.info/algo/basic/Binary-Search,Tìm kiếm nhị phân.md,html
+Các kỹ thuật cơ bản,Hai con trỏ,⭐,https://wiki.vnoi.info/algo/basic/two-pointers,Hai con trỏ.md,html
+Các kỹ thuật cơ bản,Phép toán bit,⭐,https://wiki.vnoi.info/algo/basic/bitwise-operators.md,Phép toán bit.md,html
+Các kỹ thuật cơ bản,Fun with bits,⭐,https://wiki.vnoi.info/translate/topcoder/fun-with-bits,Fun with bits.md,html
+Các kỹ thuật cơ bản,Đệ quy và quay lui,⭐,https://wiki.vnoi.info/algo/basic/backtracking.md,Đệ quy và quay lui.md,html
+Các kỹ thuật cơ bản,Chia đôi tập (Meet in the middle),⭐,https://wiki.vnoi.info/algo/basic/meet-in-the-middle.md,Chia đôi tập (Meet in the middle).md,html
+Các kỹ thuật cơ bản,Rời rạc hoá (nén số),⭐,https://wiki.vnoi.info/algo/trick/Roi-rac-hoa-va-ung-dung,Rời rạc hoá (nén số).md,html
+Cấu trúc dữ liệu,Tổng quan về cấu trúc dữ liệu,⭐,https://wiki.vnoi.info/algo/data-structures/data-structures-overview,Tổng quan về cấu trúc dữ liệu.md,html
+Cấu trúc dữ liệu,Mảng và danh sách liên kết,⭐,https://wiki.vnoi.info/algo/data-structures/array-vs-linked-lists,Mảng và danh sách liên kết.md,html
+Cấu trúc dữ liệu,Ngăn xếp (stack),⭐,https://wiki.vnoi.info/algo/data-structures/Stack,Ngăn xếp (stack).md,html
+Cấu trúc dữ liệu,Mảng cộng dồn và mảng hiệu,⭐,https://wiki.vnoi.info/algo/data-structures/prefix-sum-and-difference-array.md,Mảng cộng dồn và mảng hiệu.md,html
+Cấu trúc dữ liệu,Deque và tìm min max trên đoạn tịnh tiến,⭐⭐,https://wiki.vnoi.info/algo/data-structures/deque-min-max,Deque và tìm min max trên đoạn tịnh tiến.md,html
+Cấu trúc dữ liệu,Binary Heap,⭐⭐,https://wiki.vnoi.info/translate/wcipeg/Binary-Heap,Binary Heap.md,html
+Cấu trúc dữ liệu,Bảng băm (Hash table),⭐⭐,https://wiki.vnoi.info/algo/data-structures/hash-table,Bảng băm (Hash table).md,html
+Cấu trúc dữ liệu,Sparse Table và bài toán RMQ,⭐⭐,https://wiki.vnoi.info/algo/data-structures/rmq,Sparse Table và bài toán RMQ.md,html
+Cấu trúc dữ liệu,Persistent Data Structures,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/persistent-data-structures,Persistent Data Structures.md,html
+Cấu trúc dữ liệu,Persistent Data Structures - 🆕,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/persistent-data-structures-2,Persistent Data Structures - 🆕.md,html
+Cấu trúc dữ liệu,Skip List,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/Skip-Lists,Skip List.md,html
+Cấu trúc dữ liệu,"""Nhảy nhị phân"" với bộ nhớ O(n)",⭐⭐⭐,https://wiki.vnoi.info/vnoi-magazine/2023/binary-lifting,＂Nhảy nhị phân＂ với bộ nhớ O(n).md,html
+Cấu trúc dữ liệu,Static Wavelet Tree - 🆕,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/static-wavelet-tree,Static Wavelet Tree - 🆕.md,html
+Cấu trúc dữ liệu dạng cây,Cây Phân Đoạn - Segment Tree - Part 1,⭐⭐,https://wiki.vnoi.info/algo/data-structures/segment-tree-basic.md,Cây Phân Đoạn - Segment Tree - Part 1.md,html
+Cấu trúc dữ liệu dạng cây,Cây Phân Đoạn - Segment Tree - Part 2,⭐⭐,https://wiki.vnoi.info/algo/data-structures/segment-tree-extend,Cây Phân Đoạn - Segment Tree - Part 2.md,html
+Cấu trúc dữ liệu dạng cây,Fenwick Tree (Binary Indexed Tree),⭐⭐,https://wiki.vnoi.info/algo/data-structures/fenwick,Fenwick Tree (Binary Indexed Tree).md,html
+Cấu trúc dữ liệu dạng cây,Cải tiến Segment Tree,⭐⭐⭐,https://wiki.vnoi.info/translate/codeforces/Efficient-and-easy-segment-trees.md,Cải tiến Segment Tree.md,html
+Cấu trúc dữ liệu dạng cây,Fenwick Tree (Binary Indexed Tree) 2D,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/fenwick-2d,Fenwick Tree (Binary Indexed Tree) 2D.md,html
+Cấu trúc dữ liệu dạng cây,Interval Tree trên tập đoạn thẳng,⭐⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/interval-tree-tap-doan-thang,Interval Tree trên tập đoạn thẳng.md,html
+Cấu trúc dữ liệu dạng cây,Li-chao Tree (Cây phân đoạn trên tập đường thẳng),⭐⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/lichao-tree,Li-chao Tree (Cây phân đoạn trên tập đường thẳng).md,html
+Cấu trúc dữ liệu dạng cây,Range Tree - thầy Lê Minh Hoàng,⭐⭐⭐,https://drive.google.com/file/d/0BwcTB8a10LBwbjB2elVmdzg1XzQ/view?usp=sharing&resourcekey=0-JxqVgB488l3bVgUXg4VU2Q,Range Tree - thầy Lê Minh Hoàng.md,external
+Chia căn,Chia căn - Part 1,⭐,https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition,Chia căn - Part 1.md,html
+Chia căn,Chia căn - Part 2,⭐⭐,https://wiki.vnoi.info/algo/data-structures/mo-algorithm,Chia căn - Part 2.md,html
+Chia căn,Chia căn - 🆕 - Phần I,⭐⭐,https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition-I-new,Chia căn - 🆕 - Phần I.md,html
+Chia căn,Chia căn - 🆕 - Phần II,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition-II-new,Chia căn - 🆕 - Phần II.md,html
+Xử lý xâu,Tổng quan,⭐⭐,https://wiki.vnoi.info/algo/string/basic,Tổng quan.md,html
+Xử lý xâu,KMP,⭐⭐,https://wiki.vnoi.info/algo/string/kmp,KMP.md,html
+Xử lý xâu,Trie,⭐⭐,https://wiki.vnoi.info/algo/string/trie,Trie.md,html
+Xử lý xâu,Hash,⭐⭐,https://wiki.vnoi.info/algo/string/hash,Hash.md,html
+Xử lý xâu,Manacher,⭐⭐,https://wiki.vnoi.info/algo/string/manacher,Manacher.md,html
+Xử lý xâu,Z-function,⭐⭐⭐,https://wiki.vnoi.info/algo/string/z-algo,Z-function.md,html
+Xử lý xâu,Aho-Corasick,⭐⭐⭐,https://wiki.vnoi.info/algo/string/aho-corasick,Aho-Corasick.md,html
+Xử lý xâu,Suffix Array,⭐⭐⭐⭐,https://wiki.vnoi.info/algo/string/suffix-array,Suffix Array.md,html
+Xử lý xâu,Suffix Automaton,⭐⭐⭐⭐,https://wiki.vnoi.info/algo/string/suffix-automaton,Suffix Automaton.md,html
+Xử lý xâu,Palindrome Tree,⭐⭐⭐⭐,https://wiki.vnoi.info/translate/codeforces/palindrome-tree,Palindrome Tree.md,html
+Xử lý xâu,Suffix Tree,⭐⭐⭐⭐,https://drive.google.com/file/d/0BwcTB8a10LBwYUwwNVYzbmZiZnM/view?usp=sharing&resourcekey=0-TyQK7KSoZJW-fVpHquw6NQ,Suffix Tree.md,external
+Quy hoạch động,Nhập môn Quy hoạch động,⭐⭐,https://wiki.vnoi.info/translate/topcoder/dynamic-programming,Nhập môn Quy hoạch động.md,html
+Quy hoạch động,Quy hoạch động cơ bản (Phần 1),⭐⭐,https://wiki.vnoi.info/algo/dp/basic-dynamic-programming-1.md,Quy hoạch động cơ bản (Phần 1).md,html
+Quy hoạch động,Quy hoạch động cơ bản (Phần 2),⭐⭐,https://wiki.vnoi.info/algo/dp/basic-dynamic-programming-2.md,Quy hoạch động cơ bản (Phần 2).md,html
+Quy hoạch động,"Quy hoạch động cái túi (DP Knapsack), phần 1",⭐⭐,https://wiki.vnoi.info/algo/dp/dp-knapsack-1,"Quy hoạch động cái túi (DP Knapsack), phần 1.md",html
+Quy hoạch động,"Quy hoạch động cái túi (DP Knapsack), phần 2",⭐⭐⭐⭐,https://wiki.vnoi.info/algo/dp/dp-knapsack-2,"Quy hoạch động cái túi (DP Knapsack), phần 2.md",html
+Quy hoạch động,Một vài bài tập về Palindrome,⭐⭐,https://wiki.vnoi.info/algo/dp/palindrome-problems,Một vài bài tập về Palindrome.md,html
+Quy hoạch động,Một số bài toán QHĐ điển hình,⭐⭐,https://wiki.vnoi.info/algo/dp/basic-problems,Một số bài toán QHĐ điển hình.md,html
+Quy hoạch động,Phân tích về QHĐ - Thầy Lê Minh Hoàng,⭐⭐⭐,https://wiki.vnoi.info/algo/dp/thac-mac-ve-qhd,Phân tích về QHĐ - Thầy Lê Minh Hoàng.md,html
+Quy hoạch động,Quy hoạch động Bitmask,⭐⭐,https://wiki.vnoi.info/algo/dp/dp-bitmask,Quy hoạch động Bitmask.md,html
+Quy hoạch động,Quy hoạch động chữ số,⭐⭐,https://wiki.vnoi.info/algo/dp/digit-dp,Quy hoạch động chữ số.md,html
+Quy hoạch động,Quy hoạch động trên DAG,⭐⭐,https://wiki.vnoi.info/vnoi-magazine/2023/shortest-path-dag,Quy hoạch động trên DAG.md,html
+Quy hoạch động,Quy hoạch động Chia để trị,⭐⭐⭐,https://wiki.vnoi.info/algo/dp/dpdnc,Quy hoạch động Chia để trị.md,html
+Quy hoạch động,Một số kĩ thuật tối ưu hoá QHĐ,⭐⭐⭐,https://wiki.vnoi.info/algo/dp/Mot-so-ky-thuat-toi-uu-hoa-thuat-toan-Quy-Hoach-Dong,Một số kĩ thuật tối ưu hoá QHĐ.md,html
+Quy hoạch động,Tối ưu quy hoạch động 1 chiều (1D1D),⭐⭐⭐,https://wiki.vnoi.info/vnoi-magazine/2023/1d1d-dp-optimization,Tối ưu quy hoạch động 1 chiều (1D1D).md,html
+Quy hoạch động,Kĩ thuật Bao lồi trong QHĐ,⭐⭐⭐,https://wiki.vnoi.info/algo/dp/cht,Kĩ thuật Bao lồi trong QHĐ.md,html
+Quy hoạch động,Quy hoạch động trên cây,⭐⭐⭐,https://wiki.vnoi.info/algo/dp/treedp,Quy hoạch động trên cây.md,html
+Quy hoạch động,Quy hoạch động SOS - Phần 1,⭐⭐⭐,https://wiki.vnoi.info/algo/dp/dp-sos-1,Quy hoạch động SOS - Phần 1.md,html
+Quy hoạch động,Quy hoạch động SOS - Phần 2,⭐⭐⭐⭐,https://wiki.vnoi.info/algo/dp/dp-sos-2,Quy hoạch động SOS - Phần 2.md,html
+Đồ thị chung,Tổng quan về lý thuyết đồ thị,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/graph,Tổng quan về lý thuyết đồ thị.md,html
+Đồ thị chung,Các chủ đề cơ bản về đồ thị,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/everything,Các chủ đề cơ bản về đồ thị.md,html
+Đồ thị chung,Disjoint Set Union (DSU),⭐⭐,https://wiki.vnoi.info/algo/data-structures/disjoint-set-union,Disjoint Set Union (DSU).md,html
+Đồ thị chung,Thuật toán duyệt đồ thị theo chiều rộng (BFS),⭐⭐,https://wiki.vnoi.info/algo/graph-theory/breadth-first-search.md,Thuật toán duyệt đồ thị theo chiều rộng (BFS).md,html
+Đồ thị chung,Thuật toán BFS 0-1,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/bfs-01,Thuật toán BFS 0-1.md,html
+Đồ thị chung,Thuật toán duyệt đồ thị theo chiều sâu (DFS),⭐⭐,https://wiki.vnoi.info/algo/graph-theory/Depth-First-Search-Tree.md,Thuật toán duyệt đồ thị theo chiều sâu (DFS).md,html
+Đồ thị chung,Sắp xếp Tô-pô,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/topological-sort.md,Sắp xếp Tô-pô.md,html
+Đồ thị chung,Đường đi - Chu trình Euler,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/euler-cycle.md,Đường đi - Chu trình Euler.md,html
+Đồ thị chung,Phần 1: DFS trên DAG; thuật toán Dijkstra,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/shortest-path,Phần 1： DFS trên DAG; thuật toán Dijkstra.md,html
+Đồ thị chung,Phần 2: Xử lý chu trình âm,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/shortest-path-2,Phần 2： Xử lý chu trình âm.md,html
+Đồ thị chung,Phần 3: Thuật toán SPFA,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/spfa,Phần 3： Thuật toán SPFA.md,html
+Đồ thị chung,Cây khung nhỏ nhất trên đồ thị vô hướng,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/minimum-spanning-tree.md,Cây khung nhỏ nhất trên đồ thị vô hướng.md,html
+Đồ thị chung,Disjoint Set Union (DSU) Rollback,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/dsu-rollback,Disjoint Set Union (DSU) Rollback.md,html
+Đồ thị chung,Bài toán 2-SAT,⭐⭐⭐,https://wiki.vnoi.info/algo/graph-theory/2-SAT,Bài toán 2-SAT.md,html
+Đồ thị chung,Bài toán Luồng cực đại trên mạng,⭐⭐⭐,https://wiki.vnoi.info/algo/graph-theory/flow,Bài toán Luồng cực đại trên mạng.md,html
+Đồ thị chung,Luồng cực đại trên mạng - Translate,⭐⭐⭐,https://wiki.vnoi.info/translate/topcoder/max-flow-1-luong-cuc-dai-tren-mang-1.md,Luồng cực đại trên mạng - Translate.md,html
+Đồ thị chung,Bài toán luồng cực đại - WCIPEG,⭐⭐⭐,https://wiki.vnoi.info/translate/wcipeg/Flows,Bài toán luồng cực đại - WCIPEG.md,html
+Đồ thị chung,Luồng với chi phí cực tiểu,⭐⭐⭐,https://wiki.vnoi.info/algo/graph-theory/min-cost-flow,Luồng với chi phí cực tiểu.md,html
+Đồ thị chung,Cặp ghép cực đại,⭐⭐⭐,https://wiki.vnoi.info/algo/graph-theory/max-matching,Cặp ghép cực đại.md,html
+Đồ thị chung,Ứng dụng của luồng trên mạng,⭐⭐⭐,https://wiki.vnoi.info/algo/graph-theory/flow-application,Ứng dụng của luồng trên mạng.md,html
+Đồ thị dạng cây,Đường đi Euler trên cây,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/euler-tour-on-tree.md,Đường đi Euler trên cây.md,html
+Đồ thị dạng cây,Lowest Common Ancestor (LCA),⭐⭐,https://wiki.vnoi.info/algo/data-structures/lca-binlift.md,Lowest Common Ancestor (LCA).md,html
+Đồ thị dạng cây,Bài toán RMQ & Bài toán LCA (Dịch),⭐⭐,https://wiki.vnoi.info/translate/topcoder/Range-Minimum-Query-and-Lowest-Common-Ancestor,Bài toán RMQ & Bài toán LCA (Dịch).md,html
+Đồ thị dạng cây,Bài toán Lubenica - RMQ trên cây,⭐⭐,https://wiki.vnoi.info/algo/graph-theory/lubenica-vnoj,Bài toán Lubenica - RMQ trên cây.md,html
+Đồ thị dạng cây,Heavy Light Decomposition,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/heavy-light-decomposition,Heavy Light Decomposition.md,html
+Đồ thị dạng cây,Các phương pháp giải bài toán LCA,⭐⭐⭐,https://wiki.vnoi.info/algo/data-structures/lca,Các phương pháp giải bài toán LCA.md,html
+Đồ thị dạng cây,Thuật toán phân tách trọng tâm,⭐⭐⭐,https://wiki.vnoi.info/algo/graph-theory/centroid-decomposition.md,Thuật toán phân tách trọng tâm.md,html
+Tham lam,Tham lam,⭐⭐,https://wiki.vnoi.info/algo/greedy-new,Tham lam.md,html
+Tham lam,Matroid,⭐⭐⭐⭐,https://wiki.vnoi.info/algo/math/matroid,Matroid.md,html
+Số học,Modulo cơ bản,⭐,https://wiki.vnoi.info/algo/math/modulo,Modulo cơ bản.md,html
+Số học,Ước chung lớn nhất & Thuật toán Euclid,⭐,https://wiki.vnoi.info/algo/algebra/euclid,Ước chung lớn nhất & Thuật toán Euclid.md,html
+Số học,a^b mod c - Lũy thừa nhị phân,⭐,https://wiki.vnoi.info/algo/algebra/binary_exponentation.md,a^b mod c - Lũy thừa nhị phân.md,html
+Số học,Sàng nguyên tố,⭐,https://wiki.vnoi.info/algo/algebra/prime_sieve.md,Sàng nguyên tố.md,html
+Số học,Nghịch đảo modulo,⭐⭐,https://wiki.vnoi.info/algo/math/modular-inverse,Nghịch đảo modulo.md,html
+Số học,Kiểm tra số nguyên tố,⭐⭐,https://wiki.vnoi.info/algo/algebra/primality_check.md,Kiểm tra số nguyên tố.md,html
+Số học,Phân tích thừa số nguyên tố,⭐⭐,https://wiki.vnoi.info/algo/math/integer-factorization,Phân tích thừa số nguyên tố.md,html
+Số học,Định lý Wilson,⭐⭐,https://wiki.vnoi.info/translate/he/Wilsons-theorem,Định lý Wilson.md,html
+Số học,Định lý Lucas,⭐⭐,https://wiki.vnoi.info/translate/he/Lucas-theorem,Định lý Lucas.md,html
+Số học,Định lý Thặng dư Trung Hoa (CRT),⭐⭐,https://wiki.vnoi.info/algo/math/crt,Định lý Thặng dư Trung Hoa (CRT).md,html
+Số học,Số các ước và Tổng các ước,⭐,https://wiki.vnoi.info/algo/math/divisors,Số các ước và Tổng các ước.md,html
+Số học,Phi hàm Euler,⭐⭐,https://wiki.vnoi.info/algo/algebra/phi-ham-euler,Phi hàm Euler.md,html
+Số học,Hàm Mobius,⭐⭐⭐⭐,https://wiki.vnoi.info/translate/quora/mobius-function.md,Hàm Mobius.md,html
+Số học,Hàm nhân tính (Multiplicative Function),⭐⭐⭐⭐,https://wiki.vnoi.info/algo/math/multiplicative-function,Hàm nhân tính (Multiplicative Function).md,html
+Số học,Tính tổ hợp nCk,⭐⭐,https://wiki.vnoi.info/algo/algebra/nCk,Tính tổ hợp nCk.md,html
+Số học,Giai thừa modulo nguyên tố,⭐⭐⭐,https://wiki.vnoi.info/algo/math/factorial-modulo-prime,Giai thừa modulo nguyên tố.md,html
+Số học,Căn bậc hai modulo,⭐⭐⭐,https://wiki.vnoi.info/algo/math/sqrt-mod-p,Căn bậc hai modulo.md,html
+Số học,Logarit rời rạc,⭐⭐⭐,https://wiki.vnoi.info/algo/math/discrete-log,Logarit rời rạc.md,html
+Tổ hợp và Xác suất,Các kiến thức cơ bản về Tổ hợp (Combinatorics),⭐⭐,https://wiki.vnoi.info/translate/he/Number-Theory-5,Các kiến thức cơ bản về Tổ hợp (Combinatorics).md,html
+Tổ hợp và Xác suất,Xác suất,⭐⭐,https://wiki.vnoi.info/translate/topcoder/Hieu-ve-xac-suat,Xác suất.md,html
+Tổ hợp và Xác suất,Xác suất (Probabilities),⭐⭐,https://wiki.vnoi.info/translate/he/Number-Theory-6,Xác suất (Probabilities).md,html
+Tổ hợp và Xác suất,Bao hàm - Loại trừ (Principle of Inclusion-Exclusion),⭐⭐,https://wiki.vnoi.info/algo/algebra/pie,Bao hàm - Loại trừ (Principle of Inclusion-Exclusion).md,html
+Hình học,Hình học tính toán phần 1: Khái niệm,⭐,https://wiki.vnoi.info/algo/geometry/basic-geometry-1,Hình học tính toán phần 1： Khái niệm.md,html
+Hình học,Hình học tính toán phần 2: Giao điểm,⭐,https://wiki.vnoi.info/algo/geometry/basic-geometry-2,Hình học tính toán phần 2： Giao điểm.md,html
+Hình học,Hình học tính toán phần 3: Đa giác,⭐,https://wiki.vnoi.info/algo/geometry/basic-geometry-3,Hình học tính toán phần 3： Đa giác.md,html
+Hình học,Thuật toán đường quét (sweep line),⭐⭐,https://wiki.vnoi.info/algo/geometry/Sweep-Line.md,Thuật toán đường quét (sweep line).md,html
+Hình học,Bao lồi,⭐⭐⭐,https://wiki.vnoi.info/translate/wcipeg/Convex-Hull,Bao lồi.md,html
+Hình học,Sum-constrained convex optimization,⭐⭐⭐⭐⭐,https://wiki.vnoi.info/algo/trick/convex_greedy,Sum-constrained convex optimization.md,html
+Hình học,Tổng Minkowski,⭐⭐⭐⭐⭐,https://wiki.vnoi.info/algo/trick/minkowski-sum,Tổng Minkowski.md,html
+Đại số - Giải tích,Nhân ma trận,⭐⭐⭐,https://wiki.vnoi.info/algo/trick/matrix-multiplication,Nhân ma trận.md,html
+Đại số - Giải tích,Khử nhân ma trận,⭐⭐⭐,https://wiki.vnoi.info/algo/trick/counting-without-matrix-multiplication,Khử nhân ma trận.md,html
+Đại số - Giải tích,Áp dụng bất ngờ của đạo hàm,⭐⭐⭐,https://wiki.vnoi.info/vnoi-magazine/2023/derivative-application,Áp dụng bất ngờ của đạo hàm.md,html
+Đại số - Giải tích,Nhân nhanh đa thức - FFT,⭐⭐⭐⭐,https://wiki.vnoi.info/algo/trick/FFT,Nhân nhanh đa thức - FFT.md,html
+Lý thuyết trò chơi,Trò chơi Nim & Định lý Sprague-Grundy,⭐⭐⭐,https://wiki.vnoi.info/algo/math/game-theory.md,Trò chơi Nim & Định lý Sprague-Grundy.md,html
+Lý thuyết trò chơi,Giải thuật cắt tỉa Alpha-Beta,⭐⭐⭐,https://wiki.vnoi.info/algo/games/Giai-Thuat-Cat-Tia-Alpha-beta,Giải thuật cắt tỉa Alpha-Beta.md,html
+Tối ưu hoá,Chia để trị,⭐⭐,https://wiki.vnoi.info/algo/basic/divide-and-conquer,Chia để trị.md,html
+Tối ưu hoá,Chia để trị Chen Danqi,⭐⭐,https://wiki.vnoi.info/algo/basic/chen-danqi-dnc,Chia để trị Chen Danqi.md,html
+Tối ưu hoá,Chặt nhị phân song song,⭐⭐⭐,https://wiki.vnoi.info/algo/search/parallel-binary-search,Chặt nhị phân song song.md,html
+Tối ưu hoá,Tìm kiếm tam phân - Ternary Search,⭐⭐⭐,https://wiki.vnoi.info/translate/emaxx/Tim-kiem-tam-phan-Ternary-Search,Tìm kiếm tam phân - Ternary Search.md,html
+Tối ưu hoá,Local Search,⭐⭐⭐,https://wiki.vnoi.info/algo/search/Local-Search,Local Search.md,html

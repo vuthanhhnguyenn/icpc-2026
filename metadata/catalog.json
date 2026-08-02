@@ -1,0 +1,1050 @@
+[
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Sắp xếp",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/sorting-new",
+    "filename": "Sắp xếp.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Tìm kiếm nhị phân",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/Binary-Search",
+    "filename": "Tìm kiếm nhị phân.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Hai con trỏ",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/two-pointers",
+    "filename": "Hai con trỏ.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Phép toán bit",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/bitwise-operators.md",
+    "filename": "Phép toán bit.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Fun with bits",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/translate/topcoder/fun-with-bits",
+    "filename": "Fun with bits.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Đệ quy và quay lui",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/backtracking.md",
+    "filename": "Đệ quy và quay lui.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Chia đôi tập (Meet in the middle)",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/meet-in-the-middle.md",
+    "filename": "Chia đôi tập (Meet in the middle).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Các kỹ thuật cơ bản",
+    "roadmap_title": "Rời rạc hoá (nén số)",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/trick/Roi-rac-hoa-va-ung-dung",
+    "filename": "Rời rạc hoá (nén số).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Tổng quan về cấu trúc dữ liệu",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/data-structures-overview",
+    "filename": "Tổng quan về cấu trúc dữ liệu.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Mảng và danh sách liên kết",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/array-vs-linked-lists",
+    "filename": "Mảng và danh sách liên kết.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Ngăn xếp (stack)",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/Stack",
+    "filename": "Ngăn xếp (stack).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Mảng cộng dồn và mảng hiệu",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/prefix-sum-and-difference-array.md",
+    "filename": "Mảng cộng dồn và mảng hiệu.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Deque và tìm min max trên đoạn tịnh tiến",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/deque-min-max",
+    "filename": "Deque và tìm min max trên đoạn tịnh tiến.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Binary Heap",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/wcipeg/Binary-Heap",
+    "filename": "Binary Heap.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Bảng băm (Hash table)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/hash-table",
+    "filename": "Bảng băm (Hash table).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Sparse Table và bài toán RMQ",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/rmq",
+    "filename": "Sparse Table và bài toán RMQ.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Persistent Data Structures",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/persistent-data-structures",
+    "filename": "Persistent Data Structures.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Persistent Data Structures - 🆕",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/persistent-data-structures-2",
+    "filename": "Persistent Data Structures - 🆕.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Skip List",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/Skip-Lists",
+    "filename": "Skip List.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "\"Nhảy nhị phân\" với bộ nhớ O(n)",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/vnoi-magazine/2023/binary-lifting",
+    "filename": "＂Nhảy nhị phân＂ với bộ nhớ O(n).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu",
+    "roadmap_title": "Static Wavelet Tree - 🆕",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/static-wavelet-tree",
+    "filename": "Static Wavelet Tree - 🆕.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Cây Phân Đoạn - Segment Tree - Part 1",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/segment-tree-basic.md",
+    "filename": "Cây Phân Đoạn - Segment Tree - Part 1.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Cây Phân Đoạn - Segment Tree - Part 2",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/segment-tree-extend",
+    "filename": "Cây Phân Đoạn - Segment Tree - Part 2.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Fenwick Tree (Binary Indexed Tree)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/fenwick",
+    "filename": "Fenwick Tree (Binary Indexed Tree).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Cải tiến Segment Tree",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/codeforces/Efficient-and-easy-segment-trees.md",
+    "filename": "Cải tiến Segment Tree.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Fenwick Tree (Binary Indexed Tree) 2D",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/fenwick-2d",
+    "filename": "Fenwick Tree (Binary Indexed Tree) 2D.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Interval Tree trên tập đoạn thẳng",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/interval-tree-tap-doan-thang",
+    "filename": "Interval Tree trên tập đoạn thẳng.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Li-chao Tree (Cây phân đoạn trên tập đường thẳng)",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/lichao-tree",
+    "filename": "Li-chao Tree (Cây phân đoạn trên tập đường thẳng).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Cấu trúc dữ liệu dạng cây",
+    "roadmap_title": "Range Tree - thầy Lê Minh Hoàng",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://drive.google.com/file/d/0BwcTB8a10LBwbjB2elVmdzg1XzQ/view?usp=sharing&resourcekey=0-JxqVgB488l3bVgUXg4VU2Q",
+    "filename": "Range Tree - thầy Lê Minh Hoàng.md",
+    "source_kind": "external"
+  },
+  {
+    "category": "Chia căn",
+    "roadmap_title": "Chia căn - Part 1",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition",
+    "filename": "Chia căn - Part 1.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Chia căn",
+    "roadmap_title": "Chia căn - Part 2",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/mo-algorithm",
+    "filename": "Chia căn - Part 2.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Chia căn",
+    "roadmap_title": "Chia căn - 🆕 - Phần I",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition-I-new",
+    "filename": "Chia căn - 🆕 - Phần I.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Chia căn",
+    "roadmap_title": "Chia căn - 🆕 - Phần II",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/sqrt-decomposition-II-new",
+    "filename": "Chia căn - 🆕 - Phần II.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Tổng quan",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/basic",
+    "filename": "Tổng quan.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "KMP",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/kmp",
+    "filename": "KMP.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Trie",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/trie",
+    "filename": "Trie.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Hash",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/hash",
+    "filename": "Hash.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Manacher",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/manacher",
+    "filename": "Manacher.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Z-function",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/z-algo",
+    "filename": "Z-function.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Aho-Corasick",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/aho-corasick",
+    "filename": "Aho-Corasick.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Suffix Array",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/suffix-array",
+    "filename": "Suffix Array.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Suffix Automaton",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/string/suffix-automaton",
+    "filename": "Suffix Automaton.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Palindrome Tree",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/codeforces/palindrome-tree",
+    "filename": "Palindrome Tree.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Xử lý xâu",
+    "roadmap_title": "Suffix Tree",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://drive.google.com/file/d/0BwcTB8a10LBwYUwwNVYzbmZiZnM/view?usp=sharing&resourcekey=0-TyQK7KSoZJW-fVpHquw6NQ",
+    "filename": "Suffix Tree.md",
+    "source_kind": "external"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Nhập môn Quy hoạch động",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/topcoder/dynamic-programming",
+    "filename": "Nhập môn Quy hoạch động.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động cơ bản (Phần 1)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/basic-dynamic-programming-1.md",
+    "filename": "Quy hoạch động cơ bản (Phần 1).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động cơ bản (Phần 2)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/basic-dynamic-programming-2.md",
+    "filename": "Quy hoạch động cơ bản (Phần 2).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động cái túi (DP Knapsack), phần 1",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/dp-knapsack-1",
+    "filename": "Quy hoạch động cái túi (DP Knapsack), phần 1.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động cái túi (DP Knapsack), phần 2",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/dp-knapsack-2",
+    "filename": "Quy hoạch động cái túi (DP Knapsack), phần 2.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Một vài bài tập về Palindrome",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/palindrome-problems",
+    "filename": "Một vài bài tập về Palindrome.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Một số bài toán QHĐ điển hình",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/basic-problems",
+    "filename": "Một số bài toán QHĐ điển hình.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Phân tích về QHĐ - Thầy Lê Minh Hoàng",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/thac-mac-ve-qhd",
+    "filename": "Phân tích về QHĐ - Thầy Lê Minh Hoàng.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động Bitmask",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/dp-bitmask",
+    "filename": "Quy hoạch động Bitmask.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động chữ số",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/digit-dp",
+    "filename": "Quy hoạch động chữ số.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động trên DAG",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/vnoi-magazine/2023/shortest-path-dag",
+    "filename": "Quy hoạch động trên DAG.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động Chia để trị",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/dpdnc",
+    "filename": "Quy hoạch động Chia để trị.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Một số kĩ thuật tối ưu hoá QHĐ",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/Mot-so-ky-thuat-toi-uu-hoa-thuat-toan-Quy-Hoach-Dong",
+    "filename": "Một số kĩ thuật tối ưu hoá QHĐ.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Tối ưu quy hoạch động 1 chiều (1D1D)",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/vnoi-magazine/2023/1d1d-dp-optimization",
+    "filename": "Tối ưu quy hoạch động 1 chiều (1D1D).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Kĩ thuật Bao lồi trong QHĐ",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/cht",
+    "filename": "Kĩ thuật Bao lồi trong QHĐ.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động trên cây",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/treedp",
+    "filename": "Quy hoạch động trên cây.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động SOS - Phần 1",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/dp-sos-1",
+    "filename": "Quy hoạch động SOS - Phần 1.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Quy hoạch động",
+    "roadmap_title": "Quy hoạch động SOS - Phần 2",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/dp/dp-sos-2",
+    "filename": "Quy hoạch động SOS - Phần 2.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Tổng quan về lý thuyết đồ thị",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/graph",
+    "filename": "Tổng quan về lý thuyết đồ thị.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Các chủ đề cơ bản về đồ thị",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/everything",
+    "filename": "Các chủ đề cơ bản về đồ thị.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Disjoint Set Union (DSU)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/disjoint-set-union",
+    "filename": "Disjoint Set Union (DSU).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Thuật toán duyệt đồ thị theo chiều rộng (BFS)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/breadth-first-search.md",
+    "filename": "Thuật toán duyệt đồ thị theo chiều rộng (BFS).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Thuật toán BFS 0-1",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/bfs-01",
+    "filename": "Thuật toán BFS 0-1.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Thuật toán duyệt đồ thị theo chiều sâu (DFS)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/Depth-First-Search-Tree.md",
+    "filename": "Thuật toán duyệt đồ thị theo chiều sâu (DFS).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Sắp xếp Tô-pô",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/topological-sort.md",
+    "filename": "Sắp xếp Tô-pô.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Đường đi - Chu trình Euler",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/euler-cycle.md",
+    "filename": "Đường đi - Chu trình Euler.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Phần 1: DFS trên DAG; thuật toán Dijkstra",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/shortest-path",
+    "filename": "Phần 1： DFS trên DAG; thuật toán Dijkstra.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Phần 2: Xử lý chu trình âm",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/shortest-path-2",
+    "filename": "Phần 2： Xử lý chu trình âm.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Phần 3: Thuật toán SPFA",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/spfa",
+    "filename": "Phần 3： Thuật toán SPFA.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Cây khung nhỏ nhất trên đồ thị vô hướng",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/minimum-spanning-tree.md",
+    "filename": "Cây khung nhỏ nhất trên đồ thị vô hướng.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Disjoint Set Union (DSU) Rollback",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/dsu-rollback",
+    "filename": "Disjoint Set Union (DSU) Rollback.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Bài toán 2-SAT",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/2-SAT",
+    "filename": "Bài toán 2-SAT.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Bài toán Luồng cực đại trên mạng",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/flow",
+    "filename": "Bài toán Luồng cực đại trên mạng.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Luồng cực đại trên mạng - Translate",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/topcoder/max-flow-1-luong-cuc-dai-tren-mang-1.md",
+    "filename": "Luồng cực đại trên mạng - Translate.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Bài toán luồng cực đại - WCIPEG",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/wcipeg/Flows",
+    "filename": "Bài toán luồng cực đại - WCIPEG.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Luồng với chi phí cực tiểu",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/min-cost-flow",
+    "filename": "Luồng với chi phí cực tiểu.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Cặp ghép cực đại",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/max-matching",
+    "filename": "Cặp ghép cực đại.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị chung",
+    "roadmap_title": "Ứng dụng của luồng trên mạng",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/flow-application",
+    "filename": "Ứng dụng của luồng trên mạng.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị dạng cây",
+    "roadmap_title": "Đường đi Euler trên cây",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/euler-tour-on-tree.md",
+    "filename": "Đường đi Euler trên cây.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị dạng cây",
+    "roadmap_title": "Lowest Common Ancestor (LCA)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/lca-binlift.md",
+    "filename": "Lowest Common Ancestor (LCA).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị dạng cây",
+    "roadmap_title": "Bài toán RMQ & Bài toán LCA (Dịch)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/topcoder/Range-Minimum-Query-and-Lowest-Common-Ancestor",
+    "filename": "Bài toán RMQ & Bài toán LCA (Dịch).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị dạng cây",
+    "roadmap_title": "Bài toán Lubenica - RMQ trên cây",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/lubenica-vnoj",
+    "filename": "Bài toán Lubenica - RMQ trên cây.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị dạng cây",
+    "roadmap_title": "Heavy Light Decomposition",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/heavy-light-decomposition",
+    "filename": "Heavy Light Decomposition.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị dạng cây",
+    "roadmap_title": "Các phương pháp giải bài toán LCA",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/data-structures/lca",
+    "filename": "Các phương pháp giải bài toán LCA.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đồ thị dạng cây",
+    "roadmap_title": "Thuật toán phân tách trọng tâm",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/graph-theory/centroid-decomposition.md",
+    "filename": "Thuật toán phân tách trọng tâm.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tham lam",
+    "roadmap_title": "Tham lam",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/greedy-new",
+    "filename": "Tham lam.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tham lam",
+    "roadmap_title": "Matroid",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/matroid",
+    "filename": "Matroid.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Modulo cơ bản",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/math/modulo",
+    "filename": "Modulo cơ bản.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Ước chung lớn nhất & Thuật toán Euclid",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/algebra/euclid",
+    "filename": "Ước chung lớn nhất & Thuật toán Euclid.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "a^b mod c - Lũy thừa nhị phân",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/algebra/binary_exponentation.md",
+    "filename": "a^b mod c - Lũy thừa nhị phân.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Sàng nguyên tố",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/algebra/prime_sieve.md",
+    "filename": "Sàng nguyên tố.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Nghịch đảo modulo",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/modular-inverse",
+    "filename": "Nghịch đảo modulo.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Kiểm tra số nguyên tố",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/algebra/primality_check.md",
+    "filename": "Kiểm tra số nguyên tố.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Phân tích thừa số nguyên tố",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/integer-factorization",
+    "filename": "Phân tích thừa số nguyên tố.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Định lý Wilson",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/he/Wilsons-theorem",
+    "filename": "Định lý Wilson.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Định lý Lucas",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/he/Lucas-theorem",
+    "filename": "Định lý Lucas.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Định lý Thặng dư Trung Hoa (CRT)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/crt",
+    "filename": "Định lý Thặng dư Trung Hoa (CRT).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Số các ước và Tổng các ước",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/math/divisors",
+    "filename": "Số các ước và Tổng các ước.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Phi hàm Euler",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/algebra/phi-ham-euler",
+    "filename": "Phi hàm Euler.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Hàm Mobius",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/quora/mobius-function.md",
+    "filename": "Hàm Mobius.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Hàm nhân tính (Multiplicative Function)",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/multiplicative-function",
+    "filename": "Hàm nhân tính (Multiplicative Function).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Tính tổ hợp nCk",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/algebra/nCk",
+    "filename": "Tính tổ hợp nCk.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Giai thừa modulo nguyên tố",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/factorial-modulo-prime",
+    "filename": "Giai thừa modulo nguyên tố.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Căn bậc hai modulo",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/sqrt-mod-p",
+    "filename": "Căn bậc hai modulo.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Số học",
+    "roadmap_title": "Logarit rời rạc",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/discrete-log",
+    "filename": "Logarit rời rạc.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tổ hợp và Xác suất",
+    "roadmap_title": "Các kiến thức cơ bản về Tổ hợp (Combinatorics)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/he/Number-Theory-5",
+    "filename": "Các kiến thức cơ bản về Tổ hợp (Combinatorics).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tổ hợp và Xác suất",
+    "roadmap_title": "Xác suất",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/topcoder/Hieu-ve-xac-suat",
+    "filename": "Xác suất.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tổ hợp và Xác suất",
+    "roadmap_title": "Xác suất (Probabilities)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/he/Number-Theory-6",
+    "filename": "Xác suất (Probabilities).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tổ hợp và Xác suất",
+    "roadmap_title": "Bao hàm - Loại trừ (Principle of Inclusion-Exclusion)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/algebra/pie",
+    "filename": "Bao hàm - Loại trừ (Principle of Inclusion-Exclusion).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Hình học",
+    "roadmap_title": "Hình học tính toán phần 1: Khái niệm",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/geometry/basic-geometry-1",
+    "filename": "Hình học tính toán phần 1： Khái niệm.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Hình học",
+    "roadmap_title": "Hình học tính toán phần 2: Giao điểm",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/geometry/basic-geometry-2",
+    "filename": "Hình học tính toán phần 2： Giao điểm.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Hình học",
+    "roadmap_title": "Hình học tính toán phần 3: Đa giác",
+    "difficulty": "⭐",
+    "url": "https://wiki.vnoi.info/algo/geometry/basic-geometry-3",
+    "filename": "Hình học tính toán phần 3： Đa giác.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Hình học",
+    "roadmap_title": "Thuật toán đường quét (sweep line)",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/geometry/Sweep-Line.md",
+    "filename": "Thuật toán đường quét (sweep line).md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Hình học",
+    "roadmap_title": "Bao lồi",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/wcipeg/Convex-Hull",
+    "filename": "Bao lồi.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Hình học",
+    "roadmap_title": "Sum-constrained convex optimization",
+    "difficulty": "⭐⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/trick/convex_greedy",
+    "filename": "Sum-constrained convex optimization.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Hình học",
+    "roadmap_title": "Tổng Minkowski",
+    "difficulty": "⭐⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/trick/minkowski-sum",
+    "filename": "Tổng Minkowski.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đại số - Giải tích",
+    "roadmap_title": "Nhân ma trận",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/trick/matrix-multiplication",
+    "filename": "Nhân ma trận.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đại số - Giải tích",
+    "roadmap_title": "Khử nhân ma trận",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/trick/counting-without-matrix-multiplication",
+    "filename": "Khử nhân ma trận.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đại số - Giải tích",
+    "roadmap_title": "Áp dụng bất ngờ của đạo hàm",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/vnoi-magazine/2023/derivative-application",
+    "filename": "Áp dụng bất ngờ của đạo hàm.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Đại số - Giải tích",
+    "roadmap_title": "Nhân nhanh đa thức - FFT",
+    "difficulty": "⭐⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/trick/FFT",
+    "filename": "Nhân nhanh đa thức - FFT.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Lý thuyết trò chơi",
+    "roadmap_title": "Trò chơi Nim & Định lý Sprague-Grundy",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/math/game-theory.md",
+    "filename": "Trò chơi Nim & Định lý Sprague-Grundy.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Lý thuyết trò chơi",
+    "roadmap_title": "Giải thuật cắt tỉa Alpha-Beta",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/games/Giai-Thuat-Cat-Tia-Alpha-beta",
+    "filename": "Giải thuật cắt tỉa Alpha-Beta.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tối ưu hoá",
+    "roadmap_title": "Chia để trị",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/divide-and-conquer",
+    "filename": "Chia để trị.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tối ưu hoá",
+    "roadmap_title": "Chia để trị Chen Danqi",
+    "difficulty": "⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/basic/chen-danqi-dnc",
+    "filename": "Chia để trị Chen Danqi.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tối ưu hoá",
+    "roadmap_title": "Chặt nhị phân song song",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/search/parallel-binary-search",
+    "filename": "Chặt nhị phân song song.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tối ưu hoá",
+    "roadmap_title": "Tìm kiếm tam phân - Ternary Search",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/translate/emaxx/Tim-kiem-tam-phan-Ternary-Search",
+    "filename": "Tìm kiếm tam phân - Ternary Search.md",
+    "source_kind": "html"
+  },
+  {
+    "category": "Tối ưu hoá",
+    "roadmap_title": "Local Search",
+    "difficulty": "⭐⭐⭐",
+    "url": "https://wiki.vnoi.info/algo/search/Local-Search",
+    "filename": "Local Search.md",
+    "source_kind": "html"
+  }
+]
